@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Molitor\CmsPostGroupBuilder\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use Molitor\CmsPostGroupBuilder\Console\Commands\UpdateAllPostsSimilarityCommand;
 use Molitor\CmsPostGroupBuilder\Console\Commands\UpdatePostGroupCommand;
 use Molitor\CmsPostGroupBuilder\Console\Commands\UpdatePostSimilarityCommand;
 use Molitor\CmsPostGroupBuilder\Services\PostGroupBuilderService;
@@ -22,6 +23,7 @@ class CmsPostGroupBuilderServiceProvider extends ServiceProvider
             $this->commands([
                 UpdatePostGroupCommand::class,
                 UpdatePostSimilarityCommand::class,
+                UpdateAllPostsSimilarityCommand::class,
             ]);
         }
     }
