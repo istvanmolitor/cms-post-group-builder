@@ -63,9 +63,14 @@ class PostGroupBuilderService
             ->all();
     }
 
+    public function getPostGroupByGroup(Post $post): PostGroup
+    {
+        return $post->postGroups()->first();
+    }
+
     public function join(Post $postA, Post $postB): PostGroup
     {
-        $group = $postA->postGroups()->first() ?? $postB->postGroups()->first();
+        $group = $this->getPostGroupByGroup($postA) ?? $this->getPostGroupByGroup($postB);
 
         if ($group === null) {
             $group = PostGroup::create([
