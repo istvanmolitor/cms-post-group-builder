@@ -1,0 +1,30 @@
+{
+    "name": "istvanmolitor/cms-post-group-builder",
+    "description": "Builds and maintains CMS post groups from pairs of posts.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Molitor István",
+            "email": "istvanmolitor@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "istvanmolitor/cms": "*@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Molitor\\CmsPostGroupBuilder\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Molitor\\CmsPostGroupBuilder\\Providers\\CmsPostGroupBuilderServiceProvider"
+            ]
+        }
+    }
+}
