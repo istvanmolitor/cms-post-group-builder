@@ -10,6 +10,16 @@ use Molitor\Cms\Models\PostGroup;
 
 class PostGroupBuilderService
 {
+    public function updatePostGroup(Post $post): void
+    {
+        
+    }
+
+    public function updatePostSimilarity(Post $post): void
+    {
+
+    }
+
     public function join(Post $postA, Post $postB): PostGroup
     {
         $group = $postA->postGroups()->first() ?? $postB->postGroups()->first();
